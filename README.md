@@ -9,6 +9,12 @@ and Spring Boot 3.
 This is not a CRUD app. Every design decision below exists because of a specific
 correctness or scale requirement, and is explained rather than asserted.
 
+## Overview
+
+![WalletSys overview: Swagger UI showing the idempotent transfer endpoint, then live Grafana request-rate and p95 latency panels](docs/media/overview.gif)
+
+Recorded from a local `docker compose up`: Swagger UI shows that every transfer requires an `Idempotency-Key`, then Grafana's request-rate and p95 latency panels update under real transfer traffic sent to the running service. The users and wallets are demo data.
+
 ---
 
 ## Table of Contents
